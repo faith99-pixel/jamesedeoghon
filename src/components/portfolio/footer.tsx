@@ -30,8 +30,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-[oklch(0.93_0.012_84/0.6)]">
-              Medical doctor by profession, storyteller by calling. Author of
-              the debut novel{" "}
+              Accidental novelist and podcaster. Author of the debut novel{" "}
               <em className="text-[oklch(0.93_0.012_84/0.85)]">
                 British Natasha and the Ashewo Doctor
               </em>

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s — James Edeoghon",
   },
   description:
-    "Official portfolio of James Edeoghon: medical doctor by profession, storyteller by calling. His debut novel, British Natasha and the Ashewo Doctor, is out now.",
+    "Official portfolio of James Edeoghon: accidental novelist and podcaster. His debut novel, British Natasha and The Ashewo Doctor, turns love, migration and difficult choices into unforgettable fiction.",
   keywords: [
     "James Edeoghon",
     "British Natasha and the Ashewo Doctor",
@@ -32,14 +32,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: "James Edeoghon — Author",
     description:
-      "Doctor by profession. Storyteller by calling. The debut novel British Natasha and the Ashewo Doctor is out now.",
+      "Accidental Novelist and Podcaster. The debut novel British Natasha and The Ashewo Doctor is out now.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "James Edeoghon — Author",
     description:
-      "Doctor by profession. Storyteller by calling. The debut novel British Natasha and the Ashewo Doctor is out now.",
+      "Accidental Novelist and Podcaster. The debut novel British Natasha and The Ashewo Doctor is out now.",
   },
 };
 

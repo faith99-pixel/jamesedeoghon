@@ -19,9 +19,9 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.1, ease }}
             className="font-display font-light text-[2.9rem] leading-[1.04] tracking-[-0.01em] text-foreground sm:text-6xl lg:text-[4.6rem]"
           >
-            Doctor by <span className="italic">profession.</span>
+            Accidental <span className="italic">Novelist</span>
             <span className="ml-6 inline-block sm:ml-14">
-              Storyteller <span className="italic">by calling.</span>
+              and <span className="italic">Podcaster.</span>
             </span>
           </motion.h1>
 
@@ -32,12 +32,12 @@ export function Hero() {
             className="mt-8 max-w-lg text-[15px] leading-7 text-muted-foreground sm:text-base"
           >
             <span className="text-foreground">James Edeoghon</span> is a
-            medical doctor and writer whose debut novel,{" "}
+            lifelong reader and writer whose debut novel,{" "}
             <em className="text-foreground/90">
-              British Natasha and the Ashewo Doctor
+              British Natasha and The Ashewo Doctor
             </em>{" "}
-            turns love, migration and difficult choices into fiction that
-            lingers after the last page.
+            turns love, migration and difficult choices into unforgettable
+            fiction.
           </motion.p>
 
           <motion.div
