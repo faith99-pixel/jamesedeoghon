@@ -5,7 +5,7 @@ import { AboutContent } from "@/components/portfolio/about-content";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "James Edeoghon is a medical doctor and writer. Learn about the man behind the pen and the stethoscope, author of British Natasha and the Ashewo Doctor.",
+    "James Edeoghon is a podcaster, reader and chronicler of diasporic desire.",
 };
 
 export default function AboutPage() {
@@ -13,13 +13,8 @@ export default function AboutPage() {
     <>
       <PageHeader
         kicker="About the author"
-        title={
-          <>
-            The man behind <span className="italic">the pen</span>{" "}
-            and the stethoscope
-          </>
-        }
-        description="Physician, storyteller, and chronicler of Nigerians abroad — get to know James Edeoghon."
+        title="The Man"
+        description="Podcaster, reader and chronicler of diasporic desire."
       />
       <AboutContent />
     </>

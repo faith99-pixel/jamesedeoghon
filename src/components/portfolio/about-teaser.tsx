@@ -43,18 +43,19 @@ export function AboutTeaser() {
                 About the author
               </p>
               <h2 className="mt-6 max-w-xl font-display font-light text-4xl leading-[1.08] tracking-[-0.01em] text-foreground sm:text-5xl">
-                The man behind <span className="italic">the pen</span> and the
-                stethoscope
+                The Man
               </h2>
+              <p className="mt-4 max-w-xl text-[15px] leading-7 text-muted-foreground sm:text-base">
+                Podcaster, reader and chronicler of diasporic desire.
+              </p>
             </Reveal>
 
             <Reveal delay={0.1}>
               <p className="mt-7 max-w-xl text-[15px] leading-7 text-muted-foreground sm:text-base">
-                James Edeoghon grew up in Nigeria and works as a medical
-                doctor — a day job that seeps into his fiction in the most
-                delicious ways. His debut novel follows Leonard, a Nigerian
-                doctor in a UK residency programme, and Natasha, a British
-                nurse assistant, through a riotously complicated affair.
+                James Edeoghon grew up in Nigeria where he studied medicine.
+                His debut novel follows Leonard, a Nigerian doctor in a UK
+                residency programme, and Natasha, a British nurse assistant,
+                through a riotously complicated affair.
               </p>
               <p className="mt-5 max-w-xl text-[15px] leading-7 text-muted-foreground sm:text-base">
                 For James, fiction is not about rejecting stereotypes but

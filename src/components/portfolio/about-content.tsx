@@ -7,8 +7,8 @@ import { Reveal } from "./reveal";
 
 const facts = [
   {
-    title: "Physician",
-    text: "A practising medical doctor, navigating residency on one side of the sea and Lagos roots on the other.",
+    title: "Podcaster",
+    text: "A listener who gathers insights from today’s writers and readers of African descent.",
   },
   {
     title: "Storyteller",
@@ -67,12 +67,7 @@ export function AboutContent() {
             <Reveal delay={0.08}>
               <div className="mt-8 space-y-6 text-[15px] leading-7 text-muted-foreground sm:text-base">
                 <p>
-                  James Edeoghon grew up in Nigeria and works as a medical
-                  doctor — a day job that seeps into his fiction in the most
-                  delicious ways. Pulse Nigeria observed that being inside
-                  his prose is like being in a medical textbook, a hospital
-                  cafeteria, an exam hall: clinical in its detail, alive with
-                  the chatter of people mid-story.
+                  James Edeoghon grew up in Nigeria where he studied medicine.
                 </p>
                 <p>
                   His debut novel,{" "}

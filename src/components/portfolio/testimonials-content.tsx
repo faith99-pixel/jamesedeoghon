@@ -12,6 +12,11 @@ import {
 
 const quotes = [
   {
+    text: "To read James Edeoghon's British Natasha and the Ashewo Doctor is to be immersed in a scintillating and unique culture that is at once deeply personal and universal. One is struck by the importance of this narrative, the first fully documented life of a young Nigerian in the UK's medical ecosystem in contemporary times. The sentences thrill, every page educates and entertains and the reader is enthralled by the quiet confidence and intelligence of the writer. In this book, Edeoghon makes crisp sentences and they come alive in 3-D, an incredible feat in the time of social media.",
+    highlight: "One is struck by the importance of this narrative",
+    source: "Ikhide Ikheloa",
+  },
+  {
     text: "This novel plays with plot like a pilot might play on a plane on autopilot, and provides dialogue that seems to be happening right in front of you.",
     highlight: "dialogue that seems to be happening right in front of you",
     source: "Pulse Nigeria — Book Review, October 2026",
