@@ -6,7 +6,7 @@ import { AbujaGallery } from "./abuja-gallery";
 import { LekkiGallery } from "./lekki-gallery";
 
 const upcoming = [
-  { label: "Book launch & signing", note: "Details to be announced" },
+  { label: "Readings & signings", note: "Details to be announced" },
   { label: "Readings & festivals", note: "Dates to be announced" },
   { label: "Virtual Q&A sessions", note: "Platforms to be announced" },
 ];

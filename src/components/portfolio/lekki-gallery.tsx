@@ -26,8 +26,8 @@ const photos: EventPhoto[] = [
     src: "/images/events/img-05.jpeg",
     width: 1280,
     height: 853,
-    alt: "A woman stands and reads to the room while James Edeoghon listens from his seat.",
-    caption: "A reading from the book",
+    alt: "Juliet Nnaji performs spoken word poetry while James Edeoghon listens from his seat.",
+    caption: "Juliet Nnaji performs delicious spoken word poetry",
   },
   {
     src: "/images/events/img-06.jpeg",
@@ -47,8 +47,8 @@ const photos: EventPhoto[] = [
     src: "/images/events/img-08.jpeg",
     width: 1280,
     height: 853,
-    alt: "James Edeoghon stands speaking to attendees in the bookstore.",
-    caption: "James speaks to the room",
+    alt: "James Edeoghon stands in front of the audience and thanks the room during the reading.",
+    caption: "James thanks the room",
   },
   {
     src: "/images/events/img-09.jpeg",
@@ -61,8 +61,8 @@ const photos: EventPhoto[] = [
     src: "/images/events/img-010.jpeg",
     width: 1280,
     height: 853,
-    alt: "James Edeoghon reaches toward a book display while the audience watches.",
-    caption: "A moment among the bookshelves",
+    alt: "Readers take a selfie with James Edeoghon in front of the bookstore shelves.",
+    caption: "Selfie with readers",
   },
   {
     src: "/images/events/img-011.jpeg",
@@ -124,8 +124,8 @@ const photos: EventPhoto[] = [
     src: "/images/events/img-020.jpeg",
     width: 1280,
     height: 853,
-    alt: "James Edeoghon speaks with an attendee seated beside him.",
-    caption: "In conversation with a reader",
+    alt: "James Edeoghon and host Victoria Ene share a moment at the Lekki reading.",
+    caption: "James and host Victoria Ene at the reading",
   },
 ];
 
