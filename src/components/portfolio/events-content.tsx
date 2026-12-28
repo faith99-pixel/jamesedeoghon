@@ -3,6 +3,7 @@
 import { Reveal } from "./reveal";
 import { Newsletter } from "./newsletter";
 import { AbujaGallery } from "./abuja-gallery";
+import { LekkiGallery } from "./lekki-gallery";
 
 const upcoming = [
   { label: "Book launch & signing", note: "Details to be announced" },
@@ -13,8 +14,35 @@ const upcoming = [
 export function EventsContent() {
   return (
     <>
-      {/* Abuja reading — recap & gallery */}
+      {/* Lagos reading — recap & gallery */}
       <section className="relative py-20 md:py-24">
+        <div className="mx-auto max-w-[1200px] px-6 md:px-10">
+          <Reveal className="mx-auto max-w-2xl text-center">
+            <p className="flex items-center justify-center gap-4 text-[11px] font-semibold uppercase tracking-[0.3em] text-accent">
+              <span aria-hidden="true" className="h-px w-10 bg-accent/60" />
+              From the diary
+              <span aria-hidden="true" className="h-px w-10 bg-accent/60" />
+            </p>
+            <h2 className="mt-7 font-display font-light text-4xl leading-[1.08] tracking-[-0.01em] text-foreground sm:text-5xl">
+              The Lagos book <span className="italic">reading</span>
+            </h2>
+            <p className="mx-auto mt-6 max-w-xl text-[15px] leading-7 text-muted-foreground">
+              Moments from the book reading in Lekki, Lagos, celebrating{" "}
+              <em className="text-foreground/90">
+                British Natasha and the Ashewo Doctor
+              </em>
+              .
+            </p>
+          </Reveal>
+
+          <div className="mt-14">
+            <LekkiGallery />
+          </div>
+        </div>
+      </section>
+
+      {/* Abuja reading — recap & gallery */}
+      <section className="relative border-t border-border py-20 md:py-24">
         <div className="mx-auto max-w-[1200px] px-6 md:px-10">
           <Reveal className="mx-auto max-w-2xl text-center">
             <p className="flex items-center justify-center gap-4 text-[11px] font-semibold uppercase tracking-[0.3em] text-accent">
