@@ -20,7 +20,7 @@ const photos: EventPhoto[] = [
   "019",
   "020",
 ].map((number) => ({
-  src: `/images/events/img%20${number}.jpeg`,
+  src: `/images/events/img-${number}.jpeg`,
   width: number === "019" ? 853 : 1280,
   height: number === "019" ? 1280 : 853,
   alt: `Photo ${number} from the Lagos book reading in Lekki`,
